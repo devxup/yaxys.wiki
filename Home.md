@@ -6,6 +6,3 @@ Welcome to the yaxys wiki!
 1. Run `yarn init_db` to create all the required tables in your db
 1. Run `yarn create_operator --email somebody@gmail.com --pwd 1234`
 1. Run `yarn dev` and go to http://localhost:5000
-```
-
-```
